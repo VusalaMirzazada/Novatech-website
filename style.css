@@ -167,10 +167,10 @@ opacity:.9;
   border-bottom: 1px solid #47F5C5;
 }
 
-@media (max-width: 767px) {
+@media (min-width: 768px) {
   #about {
-    flex-direction: column;
-  }
+    flex-direction: row;
+}
 }
 
 .about__content{
